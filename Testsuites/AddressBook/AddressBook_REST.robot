@@ -2,8 +2,8 @@
 
 Documentation     This test suite is intended to test the functions of address book initiated from BOS
 
-Library           XML
-Library           requests
+
+
 Library           Collections
 Library           String
 Library           Libs/Common/CTATester.py            # BOS Communication library
